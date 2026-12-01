@@ -1,0 +1,9 @@
+../Core/Src/main.c:52:17:read_adc	56	static
+../Core/Src/main.c:73:16:read_buttons	16	static
+../Core/Src/main.c:90:5:main	72	static
+../Core/Src/main.c:142:6:SystemClock_Config	88	static
+../Core/Src/main.c:180:13:MX_ADC1_Init	56	static
+../Core/Src/main.c:240:13:MX_LPUART1_UART_Init	8	static
+../Core/Src/main.c:285:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:312:13:Buttons_GPIO_Init	40	static
+../Core/Src/main.c:336:6:Error_Handler	4	static,ignoring_inline_asm
